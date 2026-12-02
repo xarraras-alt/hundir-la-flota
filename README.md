@@ -76,7 +76,7 @@ La clase `Util` proporciona constantes y métodos auxiliares para la configuraci
 * **📌 Atributos:**
   * `RESET`: `"\u001B[0m";`
   * `ROJO`: `"\u001B[31m";`
-  * `VERDE`: ` "\u001B[32m";`
+  * `VERDE`: `"\u001B[32m";`
   * `AMARILLO`: `"\u001B[33m";`
   * `AZUL`: `"\u001B[34m";`
   * `MAGENTA`: `"\u001B[35m";`
@@ -150,17 +150,17 @@ La clase `Main` contiene el método principal que ejecuta la lógica del juego h
 
 ### ⚙️ Configuración de barcos (Javier y Enemigo)
 
-```text
+```ansi
 TABLERO DE DIMENSIONES: [12,6] de [Javier]
 INTRODUCE DATOS PARA EL BARCO 1
 ¿MODO MANUAL O AUTOMATICO? [M=Manual, A=Automatico] X
 
-MODO INCORRECTO SELECCIONADO
+[31mMODO INCORRECTO SELECCIONADO[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Javier]
 INTRODUCE DATOS PARA EL BARCO 1
 ¿MODO MANUAL O AUTOMATICO? [M=Manual, A=Automatico] A
-[4,5] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.
+[33m[4,5] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Javier]
 INTRODUCE DATOS PARA EL BARCO 2
@@ -170,18 +170,18 @@ La coordenada y: [0, 6): 1
 ¿Lo colocas en vertical? [true/false] true
 La longitud: [1, 5] 2
 Color del barco: [R=Rojo, V=Verde, A=Amarillo, M=Magenta, C=Cian] V
-[0,1] en VERTICAL MIDE 2 y tiene 3 VIDAS.
+[32m[0,1] en VERTICAL MIDE 2 y tiene 3 VIDAS.[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Javier]
 INTRODUCE DATOS PARA EL BARCO 3
 ¿MODO MANUAL O AUTOMATICO? [M=Manual, A=Automatico] A
-[2,0] en VERTICAL MIDE 2 y tiene 3 VIDAS.
+[32m[2,0] en VERTICAL MIDE 2 y tiene 3 VIDAS.[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Enemigo]
 INTRODUCE DATOS PARA EL BARCO 1
 ¿MODO MANUAL O AUTOMATICO? [M=Manual, A=Automatico] J
 
-MODO INCORRECTO SELECCIONADO
+[31mMODO INCORRECTO SELECCIONADO[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Enemigo]
 INTRODUCE DATOS PARA EL BARCO 1
@@ -191,12 +191,12 @@ La coordenada y: [0, 6): 1
 ¿Lo colocas en vertical? [true/false] false
 La longitud: [1, 5] 2
 Color del barco: [R=Rojo, V=Verde, A=Amarillo, M=Magenta, C=Cian] C
-[1,1] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.
+[36m[1,1] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Enemigo]
 INTRODUCE DATOS PARA EL BARCO 2
 ¿MODO MANUAL O AUTOMATICO? [M=Manual, A=Automatico] A
-[5,0] en VERTICAL MIDE 1 y tiene 3 VIDAS.
+[32m[5,0] en VERTICAL MIDE 1 y tiene 3 VIDAS.[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Enemigo]
 INTRODUCE DATOS PARA EL BARCO 3
@@ -207,51 +207,51 @@ La coordenada y: [0, 6): 0
 La longitud: [1, 5] 1
 Color del barco: [R=Rojo, V=Verde, A=Amarillo, M=Magenta, C=Cian] R
 
-DATOS INCORRECTOS, INTRODUCE UNOS NUEVOS
+[31mDATOS INCORRECTOS, INTRODUCE UNOS NUEVOS[0m
 
 TABLERO DE DIMENSIONES: [12,6] de [Enemigo]
 INTRODUCE DATOS PARA EL BARCO 3
 ¿MODO MANUAL O AUTOMATICO? [M=Manual, A=Automatico] A
-[2,4] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.
+[32m[2,4] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.[0m
 ```
 
 ### 🗺️ Visualización de tableros
 
-```text
+```ansi
 *************************************
 *        TABLERO DE Javier          *
 *************************************
 
-BARCO [1]: [4,5] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.
-BARCO [2]: [0,1] en VERTICAL MIDE 2 y tiene 3 VIDAS.
-BARCO [3]: [2,0] en VERTICAL MIDE 2 y tiene 3 VIDAS.
+BARCO [1]: [33m[4,5] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.[0m
+BARCO [2]: [32m[0,1] en VERTICAL MIDE 2 y tiene 3 VIDAS.[0m
+BARCO [3]: [32m[2,0] en VERTICAL MIDE 2 y tiene 3 VIDAS.[0m
 
-[*][*][3][*][*][*][*][*][*][*][*][*]
-[2][*][3][*][*][*][*][*][*][*][*][*]
-[2][*][*][*][*][*][*][*][*][*][*][*]
-[*][*][*][*][*][*][*][*][*][*][*][*]
-[*][*][*][*][*][*][*][*][*][*][*][*]
-[*][*][*][*][1][1][*][*][*][*][*][*]
+[34m[*][*][32m[3][34m[*][*][*][*][*][*][*][*][*][0m
+[32m[2][34m[*][32m[3][34m[*][*][*][*][*][*][*][*][*][0m
+[32m[2][34m[*][*][*][*][*][*][*][*][*][*][*][0m
+[34m[*][*][*][*][*][*][*][*][*][*][*][*][0m
+[34m[*][*][*][*][*][*][*][*][*][*][*][*][0m
+[34m[*][*][*][*][33m[1][1][34m[*][*][*][*][*][*][0m
 
 *************************************
 *        TABLERO DE Enemigo         *
 *************************************
 
-BARCO [1]: [1,1] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.
-BARCO [2]: [5,0] en VERTICAL MIDE 1 y tiene 3 VIDAS.
-BARCO [3]: [2,4] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.
+BARCO [1]: [36m[1,1] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.[0m
+BARCO [2]: [32m[5,0] en VERTICAL MIDE 1 y tiene 3 VIDAS.[0m
+BARCO [3]: [32m[2,4] en HORIZONTAL MIDE 2 y tiene 3 VIDAS.[0m
 
-[*][*][*][*][*][2][*][*][*][*][*][*]
-[*][1][1][*][*][*][*][*][*][*][*][*]
-[*][*][*][*][*][*][*][*][*][*][*][*]
-[*][*][*][*][*][*][*][*][*][*][*][*]
-[*][*][3][3][*][*][*][*][*][*][*][*]
-[*][*][*][*][*][*][*][*][*][*][*][*]
+[34m[*][*][*][*][*][32m[2][34m[*][*][*][*][*][*][0m
+[34m[*][36m[1][1][34m[*][*][*][*][*][*][*][*][*][0m
+[34m[*][*][*][*][*][*][*][*][*][*][*][*][0m
+[34m[*][*][*][*][*][*][*][*][*][*][*][*][0m
+[34m[*][*][32m[3][3][34m[*][*][*][*][*][*][*][*][0m
+[34m[*][*][*][*][*][*][*][*][*][*][*][*][0m
 ```
 
 ### 💥 Turnos y resultado final
 
-```text
+```ansi
 EL BARCO [3] DE Javier HA SIDO TOCADO...
 EL BARCO [3] DE Javier HA SIDO TOCADO...
 EL BARCO [3] DE Enemigo HA SIDO TOCADO...
@@ -263,14 +263,14 @@ EL BARCO [1] DE Javier HA SIDO TOCADO...
 EL BARCO [3] DE Enemigo HA SIDO TOCADO...
 EL BARCO [2] DE Javier HA SIDO TOCADO...
 EL BARCO [3] DE Javier HA SIDO TOCADO...
-¡Y HUNDIDO!
+[35m¡Y HUNDIDO![0m
 EL BARCO [2] DE Enemigo HA SIDO TOCADO...
 EL BARCO [1] DE Javier HA SIDO TOCADO...
-¡Y HUNDIDO!
+[35m¡Y HUNDIDO![0m
 EL BARCO [3] DE Enemigo HA SIDO TOCADO...
-¡Y HUNDIDO!
+[35m¡Y HUNDIDO![0m
 EL BARCO [2] DE Javier HA SIDO TOCADO...
-¡Y HUNDIDO!
+[35m¡Y HUNDIDO![0m
 
 El ganador ha sido: [Enemigo] en [170] turnos.
 ```
