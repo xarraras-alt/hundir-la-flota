@@ -104,11 +104,17 @@ public class Barco {
     }
 
     public void tocado(int numBarco, String nombreJugador) {
-
+        if (vidas > 0) {
+            vidas--;
+            String txt = String.format("EL BARCO [%d] DE %s HA SIDO TOCADO\n", numBarco, nombreJugador);
+            if (vidas == 0) {
+                hundido();
+            }
+        }
     }
 
     public void hundido() {
-
+        System.out.println("¡Y HUNDIDO!");
     }
 
     @Override
