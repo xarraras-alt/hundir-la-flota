@@ -77,6 +77,40 @@ public class Barco {
 
     // endregion
 
+    public boolean estaEn(int fila, int columna) {
+        if (vertical) {
+            if (this.columna != columna) {
+                return false;
+            }
+            if (fila < this.fila) {
+                return false;
+            }
+            if (fila >= this.fila + longitud) {
+                return false;
+            }
+            return true;
+        } else {
+            if (fila != this.fila) {
+                return false;
+            }
+            if (columna < this.columna) {
+                return false;
+            }
+            if (columna >= this.columna + longitud) {
+                return false;
+            }
+            return true;
+        }
+    }
+
+    public void tocado(int numBarco, String nombreJugador) {
+
+    }
+
+    public void hundido() {
+
+    }
+
     @Override
     public String toString() {
         return this.color + "Barco{" +

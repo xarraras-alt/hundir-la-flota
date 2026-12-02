@@ -1,6 +1,6 @@
 # 🚢 Hundir la Flota (Battleship) - Examen UT4
 
-Aplicación de consola desarrollada en **Java** para el módulo de **Programación** (1º DAM - Examen UT4, 26/11/2024). El proyecto simula el clásico juego de *Hundir la flota* entre dos jugadores, combinando la configuración manual o aleatoria de los tableros con una simulación automática de disparos por turnos hasta que uno de los jugadores pierde toda su flota.
+Aplicación de consola desarrollada en **Java** para el módulo de **Programación**. El proyecto simula el clásico juego de *Hundir la flota* entre dos jugadores, combinando la configuración manual o aleatoria de los tableros con una simulación automática de disparos por turnos hasta que uno de los jugadores pierde toda su flota.
 
 ---
 
@@ -41,10 +41,10 @@ src/
 Modela cada embarcación del tablero.
 * **Atributos:** `x`, `y`, `esVertical`, `longitud`, `vidas`, `color`.
 * **Constructores:**
-  * `Barco(x, y, esVertical, longitud, color)`: Inicializa un barco validando las reglas de longitud y color.
-  * `Barco()`: Genera un barco con posición, orientación, longitud y color aleatorios válidos.
+  * `Barco(x, y, esVertical, longitud, color)`: Constructor que inicializa los atributos con valores proporcionados por el usuario. Aquí es dónde deberéis validar que se cumplen las reglas arriba indicadas.
+  * `Barco()`: Constructor que inicializa el barco de forma automática con posiciones y atributos aleatorios en función de las reglas arriba indicadas.
 * **Métodos principales:**
-  * `estaEn(x, y)`: Comprueba si el barco ocupa la coordenada indicada.
+  * `estaEn(x, y)`: Devuelve true si el barco ocupa la posición (x, y) del tablero, y false en caso contrario.
   * `tocado(numBarco, nombreJugador)`: Resta una vida, muestra el aviso de impacto y llama a `hundido()` si llega a `0` vidas.
   * `hundido()`: Muestra el mensaje de hundimiento del barco.
   * `toString()`: Devuelve la descripción textual formateada con su color correspondiente.

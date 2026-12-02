@@ -1,4 +1,4 @@
-package edu.masanz.da.ut4;
+package edu.masanz.da.ut4.app;
 
 import edu.masanz.da.ut4.entity.Barco;
 
