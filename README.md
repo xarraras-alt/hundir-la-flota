@@ -1,10 +1,5 @@
 # 🚢 Hundir la flota
 
-* **🎓 CICLO FORMATIVO:** DESARROLLO DE APLICACIONES MULTIPLATAFORMA
-* **💻 MÓDULO:** Programación
-* **📚 CURSO:** DAM1 — **EXAMEN UT4**
-* **📅 Fecha:** 26/11/2024
-
 La aplicación simula el juego básico de **hundir la flota** entre dos jugadores, donde cada uno coloca estratégicamente sus barcos en su tablero y se turnan disparando hasta que todos los barcos de un jugador son hundidos.
 
 ---
