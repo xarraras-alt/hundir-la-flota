@@ -79,13 +79,13 @@ La clase `Tablero` gestiona la colocación de barcos, la interacción con ellos,
 La clase `Util` proporciona constantes y métodos auxiliares para la configuración y funcionalidad del juego. Estará en el paquete `es.masanz.ut4.examen.util`.
 
 * **📌 Atributos:**
-  * `RESET`: `"[0m";`
-  * `ROJO`: `"[31m";`
-  * `VERDE`: `"[32m";`
-  * `AMARILLO`: `"[33m";`
-  * `AZUL`: `"[34m";`
-  * `MAGENTA`: `"[35m";`
-  * `CIAN`: `"[36m";`
+  * `RESET`: `"\u001B[0m";`
+  * `ROJO`: `"\u001B[31m";`
+  * `VERDE`: ` "\u001B[32m";`
+  * `AMARILLO`: `"\u001B[33m";`
+  * `AZUL`: `"\u001B[34m";`
+  * `MAGENTA`: `"\u001B[35m";`
+  * `CIAN`: `"\u001B[36m";`
   * `ALTURA_TABLERO`: Altura de los tableros.
   * `ANCHURA_TABLERO`: Anchura de los tableros.
   * `LONG_MAX_BARCO`: Longitud máxima que debe tener un barco.
